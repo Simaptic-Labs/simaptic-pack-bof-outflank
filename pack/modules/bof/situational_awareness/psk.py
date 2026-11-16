@@ -1,0 +1,22 @@
+import base64
+
+from empire.server.core.module_context import ModuleContext
+from empire.server.core.module_models import ModuleResult
+
+
+class Module:
+    @staticmethod
+    def generate(context: ModuleContext) -> ModuleResult:
+
+        bof_data = context.read_source_bytes(context.module.bof.x64)
+        b64_bof_data = base64.b64encode(bof_data).decode("utf-8")
+
+        output = context.main_menu.modulesv2.format_bof_output(
+            bof_data_b64=b64_bof_data,
+            hex_data="",
+            agent_language=context.agent_language,
+            obfuscate=context.obfuscate,
+        )
+        if isinstance(output, ModuleResult):
+            return output
+        return ModuleResult(data=output)
