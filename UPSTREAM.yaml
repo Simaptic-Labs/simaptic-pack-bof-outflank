@@ -1,0 +1,129 @@
+# Upstream provenance for vendored sources under src/.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, and files that differ (empty = exact match).
+# See README.md for the generated "Sources and licenses" table.
+#
+# All vendored copies here come from outflanknl/C2-Tool-Collection at the same
+# pinned commit e371a38c (2023-10-27, "DetailedOSInfo"), which was independently
+# verified: every vendored file's git blob SHA matches upstream at that commit.
+
+sources:
+  AddMachineAccount:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/AddMachineAccount/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Domaininfo:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Domaininfo/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  FindObjects:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/FindObjects/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Lapsdump:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Lapsdump/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Psc:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Psc/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Psk:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Psk/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Psm:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Psm/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Psw:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Psw/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Psx:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Psx/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  ReconAD:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/ReconAD/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Smbinfo:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Smbinfo/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  SprayAD:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/SprayAD/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  StartWebClient:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/StartWebClient/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  WdToggle:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/WdToggle/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
+
+  Winver:
+    repo: https://github.com/outflanknl/C2-Tool-Collection
+    commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+    path: BOF/Winver/SOURCE
+    license: none
+    author: Outflank B.V.
+    differs: []
