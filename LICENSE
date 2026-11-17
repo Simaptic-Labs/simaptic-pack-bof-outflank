@@ -1,2 +1,52 @@
-Placeholder: the licence for this repository has not been decided.
-All rights reserved by BC Security until it is.
+Licensing for this Empire module pack
+=====================================
+
+The files Empire authored in this repository — module YAMLs under
+`pack/modules/`, module Python generators and helpers, the top-level
+`Makefile`, CI scripts under `.github/`, `UPSTREAM.yaml`, `README.md`,
+`CHANGELOG.md`, and this LICENSE file — are released under the
+BSD-3-Clause license (below).
+
+Each `src/<tool>/` directory vendors third-party source under the terms
+stated inside that directory: a verbatim upstream `LICENSE` file when
+upstream has one, or a `NOTICE` file when it does not. `UPSTREAM.yaml`
+records the upstream repository, pinned commit, SPDX license id, and
+author for every vendored source. The "Sources and licenses" table in
+`README.md` summarises the same information.
+
+Two GPL-2.0 vendored sources carry their GPL-2.0 terms in their own
+`src/<tool>/LICENSE` file (see `UPSTREAM.yaml`). The BSD-3-Clause grant
+below does not relicense them.
+
+
+BSD-3-Clause license (Empire-authored files)
+--------------------------------------------
+
+Copyright (c) 2026 BC Security
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

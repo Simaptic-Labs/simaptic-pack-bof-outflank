@@ -13,3 +13,31 @@ Empire core; do not edit them by hand. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Documentation: [docs/INSTALLING.md](docs/INSTALLING.md),
 [docs/SECURITY.md](docs/SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Sources and licenses
+
+Every vendored source under `src/<tool>/` is pinned to an upstream commit in
+[`UPSTREAM.yaml`](UPSTREAM.yaml). CI rebuilds each module's `.o` from that
+pinned source. Where upstream ships a LICENSE, `src/<tool>/LICENSE` carries it
+verbatim; where upstream has none, `src/<tool>/NOTICE` records the author and
+upstream URL + commit.
+
+<!-- sources:start -->
+| Source | Upstream | Commit | License |
+|---|---|---|---|
+| `src/AddMachineAccount` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Domaininfo` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/FindObjects` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Lapsdump` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Psc` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Psk` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Psm` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Psw` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Psx` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/ReconAD` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Smbinfo` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/SprayAD` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/StartWebClient` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/WdToggle` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+| `src/Winver` | [outflanknl/C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | [`e371a38`](https://github.com/outflanknl/C2-Tool-Collection/tree/e371a38c717edaf1650923575ab33bee0dd3e0ee) | none |
+<!-- sources:end -->

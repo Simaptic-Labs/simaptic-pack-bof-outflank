@@ -1,0 +1,10 @@
+NOTICE for src/Lapsdump/
+
+The upstream repository does not include a LICENSE file. The vendored
+copy is redistributed here with attribution as part of an Empire
+module pack.
+
+- Upstream: https://github.com/outflanknl/C2-Tool-Collection
+- Commit: e371a38c717edaf1650923575ab33bee0dd3e0ee
+- Path: BOF/Lapsdump/SOURCE
+- Author: Outflank B.V.
