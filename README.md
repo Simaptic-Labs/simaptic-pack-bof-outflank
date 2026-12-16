@@ -1,4 +1,4 @@
-# empire-pack-bof-outflank
+# simaptic-pack-bof-outflank
 
 Outflank BOF modules (Cornelis de Plaa)
 
