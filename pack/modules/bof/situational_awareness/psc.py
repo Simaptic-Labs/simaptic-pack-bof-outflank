@@ -1,7 +1,7 @@
 import base64
 
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
 
 
 class Module:
@@ -14,7 +14,7 @@ class Module:
         output = context.main_menu.modulesv2.format_bof_output(
             bof_data_b64=b64_bof_data,
             hex_data="",
-            agent_language=context.agent_language,
+            agent_language=context.beacon_language,
             obfuscate=context.obfuscate,
         )
         if isinstance(output, ModuleResult):
