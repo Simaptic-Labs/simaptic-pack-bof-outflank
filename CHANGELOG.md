@@ -5,6 +5,12 @@ All notable changes to `simaptic-pack-bof-outflank` are documented here, in the
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.3] - 2026-12-23
+
+### Fixed
+
+- Rename `agent_language` keyword argument to `beacon_language` in `format_bof_output()` calls to match Simaptic CE's renamed parameter
+
 ## [1.0.2]
 
 ### Fixed
