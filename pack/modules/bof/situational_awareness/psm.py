@@ -19,7 +19,7 @@ class Module:
         output = context.main_menu.modulesv2.format_bof_output(
             bof_data_b64=b64_bof_data,
             hex_data=packer.getbuffer_data(),
-            agent_language=context.agent_language,
+            agent_language=context.beacon_language,
             obfuscate=context.obfuscate,
         )
         if isinstance(output, ModuleResult):
