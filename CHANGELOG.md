@@ -5,6 +5,13 @@ All notable changes to `simaptic-pack-bof-outflank` are documented here, in the
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.2]
+
+### Fixed
+
+- Rename `empire.server` imports to `simaptic.server` and fix `context.agent_language` → `context.beacon_language` in all 7 custom-generate modules.
+- Pin CI to `simaptic-pack-ci` and rename workflow inputs.
+
 ## [1.0.1]
 
 ### Changed
